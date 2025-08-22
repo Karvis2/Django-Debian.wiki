@@ -10,7 +10,7 @@ Django-sovelluksen tuotantoympäristö poikkeaa sovelluksenkehityksen aikaisesta
 ## NGINX
 NGINX on (Engine X) on Web- ja välityspalvelin (reverse proxy), jolla voidaan suojata varsinaisia web-palvelimia hyökkäyksiltä tai tehdä kuormituksen tasausta( load balancing). [Esimerkki NGINX-palvelimen käyttämiseksi edustapalvelimena](https://github.com/TiViOpetus/Jtuki/wiki/NGINX-palvelin).
 
-##Gunicorn
+## Gunicorn
 Gunigorn (Green unicorn) on **WSGI**-palvelin (Web Server Gateway Interface), jonka tehtävänä on ottaa selaimen tai edustapalvelimen sille lähettämät HTTP- tai HTTPS-sanomat ja muuttaa ne Django-sovelluksen ymmärtämäksi funktioiksi. Django luo tätä tarkoitusta varten tiedoston, joka sisältää tarvittavat funktiot. Palvelinta ei kannata käyttää suoraan tuotantopalvelimena, koska siinä ei ole riittävää suojausta.
 
 ## Django
