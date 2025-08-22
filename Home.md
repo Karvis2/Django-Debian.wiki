@@ -14,4 +14,7 @@ NGINX on (Engine X) on Web- ja välityspalvelin (reverse proxy), jolla voidaan s
 Gunigorn (Green unicorn) on **WSGI**-palvelin (Web Server Gateway Interface), jonka tehtävänä on ottaa selaimen tai edustapalvelimen sille lähettämät HTTP- tai HTTPS-sanomat ja muuttaa ne Django-sovelluksen ymmärtämäksi funktioiksi. Django luo tätä tarkoitusta varten tiedoston, joka sisältää tarvittavat funktiot. Palvelinta ei kannata käyttää suoraan tuotantopalvelimena, koska siinä ei ole riittävää suojausta.
 
 ## Django
-Django on Python-pohjainen kehitysympäristö Web-sovellusten tekemiseen. Django-sovellusta voi ajaa ilman erillistä web-palvelinta. 
+Django on Python-pohjainen kehitysympäristö Web-sovellusten tekemiseen. Django-sovellusta voi ajaa ilman erillistä web-palvelinta. Sovelluskehitysvaiheessa palvelin käynnistetään komennolla `python manage.py runserver`. Sovelluskehityspalvelinta ei saa käyttää tuotantotarkoituksiin, se on vain testaamista ja debuggaamista varten.
+
+## PostgreSQL
+PostgreSQL on relaatio- ja tapahtumankäsittelytietokantapalvelin, joka tukee useita eri ohjelmointikieliä. Se toimii useiden eri sovellustenn tietovarastona ja siihen on saatavilla monia laajennuksia, kuten **PostGIS** , joka on yleisin paikkatietojen käsittelyyn käytetty työkalu.
